@@ -1,0 +1,1 @@
+This page contains a step-by-step process on how new tests can be added to the framework, and how can they be run with various tools.
